@@ -23,7 +23,7 @@
         <maven.deploy.skip>true</maven.deploy.skip>
         <central.skipPublishing>true</central.skipPublishing>
 
-        <version.org.asciidoctor>3.2.0</version.org.asciidoctor>
+        <version.org.asciidoctor>3.3.0</version.org.asciidoctor>
     </properties>
 
     <build>
